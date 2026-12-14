@@ -20,7 +20,15 @@ pub use messages::{IpcCommand, IpcErrorPayload, IpcRequest, IpcResponse};
 pub use notifications::Notification;
 
 /// Current IPC schema version
-pub const IPC_SCHEMA_VERSION: u32 = 1;
+///
+/// Version 2: responses carry the CLI `data` payload verbatim, errors carry
+/// the CLI error report (code, message, suggestions, exit code), responses
+/// carry warnings, and command payloads mirror the CLI flags (`lock`, ...).
+///
+/// Version 3 added `IssueRank`, `IssueRankOrder`, `IssueScore` and the `sort`
+/// field of `IssueList`. These change the archived layout of `IpcCommand`,
+/// so a version 2 daemon cannot decode them.
+pub const IPC_SCHEMA_VERSION: u32 = 3;
 
 /// Default request timeout in milliseconds
 pub const DEFAULT_TIMEOUT_MS: u64 = 10_000;

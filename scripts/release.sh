@@ -15,7 +15,7 @@ set -euo pipefail
 #   ./scripts/release.sh --bump patch --push     # push to trigger CI/CD
 #   ./scripts/release.sh --bump patch --wait     # watch CI run after push
 
-REPO="neul-labs/grite"
+REPO="tokenshore/grite"
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 ROOT_DIR="$(cd "${SCRIPT_DIR}/.." && pwd)"
 cd "${ROOT_DIR}"

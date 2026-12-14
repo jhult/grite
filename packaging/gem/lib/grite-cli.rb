@@ -9,7 +9,7 @@ require 'zlib'
 
 module GriteCli
   VERSION = '0.5.1'
-  REPO = 'neul-labs/grite'
+  REPO = 'tokenshore/grite'
 
   class << self
     def cache_dir

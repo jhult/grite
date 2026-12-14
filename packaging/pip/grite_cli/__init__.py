@@ -17,7 +17,7 @@ import tempfile
 import shutil
 from pathlib import Path
 
-REPO = "neul-labs/grite"
+REPO = "tokenshore/grite"
 
 
 def get_cache_dir() -> Path:

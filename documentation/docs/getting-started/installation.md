@@ -7,7 +7,7 @@ This guide covers all methods to install grite on your system.
 The fastest way to install grite:
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/neul-labs/grite/main/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/tokenshore/grite/main/install.sh | bash
 ```
 
 This downloads the pre-built binary for your platform and installs to `~/.local/bin/`.
@@ -57,7 +57,7 @@ This downloads the pre-built binary for your platform and installs to `~/.local/
 Build from source for the latest development version:
 
 ```bash
-git clone https://github.com/neul-labs/grite.git
+git clone https://github.com/tokenshore/grite.git
 cd grite
 ./install.sh --source
 ```
@@ -98,7 +98,7 @@ To update grite to the latest version:
 
     Run the install script again:
     ```bash
-    curl -fsSL https://raw.githubusercontent.com/neul-labs/grite/main/install.sh | bash
+    curl -fsSL https://raw.githubusercontent.com/tokenshore/grite/main/install.sh | bash
     ```
 
 === "Homebrew"

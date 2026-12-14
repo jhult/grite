@@ -3,7 +3,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](../LICENSE)
 [![Crates.io](https://img.shields.io/crates/v/grite.svg)](https://crates.io/crates/grite)
 [![Documentation](https://img.shields.io/badge/docs-docs.rs-green.svg)](https://docs.rs/grite)
-[![Build Status](https://img.shields.io/github/actions/workflow/status/neul-labs/grite/ci.yml?branch=main)](https://github.com/neul-labs/grite/actions)
+[![Build Status](https://img.shields.io/github/actions/workflow/status/tokenshore/grite/ci.yml?branch=main)](https://github.com/tokenshore/grite/actions)
 
 **The command-line interface for Grite — git-backed issue tracking that works offline, syncs with `git push`, and coordinates AI agents without conflicts.**
 
@@ -41,7 +41,7 @@ Two agents edit the same issue at the same time? Both changes are preserved. Gri
 
 ```bash
 # Quick install (all platforms)
-curl -fsSL https://raw.githubusercontent.com/neul-labs/grite/main/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/tokenshore/grite/main/install.sh | bash
 
 # macOS / Linux via Homebrew
 brew install neul-labs/tap/grite
@@ -326,12 +326,26 @@ grite issue show $(grite issue list --json | jq -r '.[0].id')
 
 ## See Also
 
-- [Grite Repository](https://github.com/neul-labs/grite) — Main project, architecture, and documentation
+- [Grite Repository](https://github.com/tokenshore/grite) — Main project, architecture, and documentation
 - [libgrite-cli](../libgrite-cli) — Programmatic API for embedding in Rust applications
 - [grite-daemon](../grite-daemon) — Background daemon for performance
 - [docs.rs/grite](https://docs.rs/grite) — Rust API documentation
 
 ---
+
+## Part of the Neul Labs toolchain
+
+Explore the rest of the Neul Labs developer tools:
+
+| Project | Description |
+| --- | --- |
+| [rjest](https://github.com/neul-labs/rjest) | A blazing-fast, Jest-compatible test runner — 100x faster warm runs. |
+| [rpytest](https://github.com/neul-labs/rpytest) | Run your pytest suite faster. Change nothing. |
+| [rninja](https://github.com/neul-labs/rninja) | Drop-in Ninja replacement with built-in caching. |
+| [gity](https://github.com/neul-labs/gity) | Make large Git repositories feel instant. |
+| [stkd](https://github.com/neul-labs/stkd) | Stacked diffs for GitHub and GitLab. |
+
+Learn more at [neullabs.com](https://www.neullabs.com).
 
 ## License
 

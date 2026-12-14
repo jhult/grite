@@ -2,7 +2,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Crates.io](https://img.shields.io/crates/v/grite.svg)](https://crates.io/crates/grite)
-[![Build Status](https://img.shields.io/github/actions/workflow/status/neul-labs/grite/ci.yml?branch=main)](https://github.com/neul-labs/grite/actions)
+[![Build Status](https://img.shields.io/github/actions/workflow/status/tokenshore/grite/ci.yml?branch=main)](https://github.com/tokenshore/grite/actions)
 [![Documentation](https://img.shields.io/badge/docs-neullabs.com-green.svg)](https://docs.neullabs.com/grite)
 [![npm](https://img.shields.io/npm/v/grite-cli)](https://www.npmjs.com/package/grite-cli)
 [![PyPI](https://img.shields.io/pypi/v/grite-cli)](https://pypi.org/project/grite-cli/)
@@ -11,6 +11,8 @@
 **The issue tracker that lives in your repo. Built for AI agents. Works for humans.**
 
 Grite stores issues as an append-only event log inside git refs (`refs/grite/wal`), keeping your working tree pristine while enabling seamless multi-agent collaboration through deterministic CRDT-based conflict resolution. No servers. No databases. No merge conflicts. Just git.
+
+**[Website](https://grite.neullabs.com)** · **[Documentation](https://docs.neullabs.com/grite)** · **[GitHub](https://github.com/tokenshore/grite)**
 
 ---
 
@@ -189,7 +191,7 @@ Grite is distributed as a standalone binary with zero runtime dependencies excep
 
 ```bash
 # One-line install — downloads the correct binary for your platform
-curl -fsSL https://raw.githubusercontent.com/neul-labs/grite/main/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/tokenshore/grite/main/install.sh | bash
 ```
 
 This installs `grite` and `grite-daemon` to `~/.local/bin/` (or `~/bin/` on macOS).
@@ -218,7 +220,7 @@ choco install grite
 
 ### Pre-built Binaries
 
-Download pre-built binaries for Linux (x86_64, ARM64, musl), macOS (x86_64, ARM64, Universal), and Windows from the [GitHub Releases](https://github.com/neul-labs/grite/releases) page.
+Download pre-built binaries for Linux (x86_64, ARM64, musl), macOS (x86_64, ARM64, Universal), and Windows from the [GitHub Releases](https://github.com/tokenshore/grite/releases) page.
 
 **Prerequisites:** Git 2.38 or later.
 
@@ -226,7 +228,7 @@ Download pre-built binaries for Linux (x86_64, ARM64, musl), macOS (x86_64, ARM6
 
 ```bash
 # Clone the repository
-git clone https://github.com/neul-labs/grite.git
+git clone https://github.com/tokenshore/grite.git
 cd grite
 
 # Build the release binaries
@@ -454,8 +456,8 @@ Full documentation is available at [docs.neullabs.com/grite](https://docs.neulla
 
 ## Community and Support
 
-- **GitHub Issues:** [Report bugs and request features](https://github.com/neul-labs/grite/issues)
-- **GitHub Discussions:** [Ask questions and share workflows](https://github.com/neul-labs/grite/discussions)
+- **GitHub Issues:** [Report bugs and request features](https://github.com/tokenshore/grite/issues)
+- **GitHub Discussions:** [Ask questions and share workflows](https://github.com/tokenshore/grite/discussions)
 - **Documentation:** [docs.neullabs.com/grite](https://docs.neullabs.com/grite)
 - **Crate Docs:** [docs.rs/grite](https://docs.rs/grite)
 
@@ -481,8 +483,28 @@ RUST_LOG=debug cargo run --bin grite -- issue list
 
 ---
 
+## Part of the Neul Labs toolchain
+
+Explore the rest of the Neul Labs developer tools:
+
+| Project | Description |
+| --- | --- |
+| [rjest](https://github.com/neul-labs/rjest) | A blazing-fast, Jest-compatible test runner — 100x faster warm runs. |
+| [rpytest](https://github.com/neul-labs/rpytest) | Run your pytest suite faster. Change nothing. |
+| [rninja](https://github.com/neul-labs/rninja) | Drop-in Ninja replacement with built-in caching. |
+| [gity](https://github.com/neul-labs/gity) | Make large Git repositories feel instant. |
+| [stkd](https://github.com/neul-labs/stkd) | Stacked diffs for GitHub and GitLab. |
+
+Learn more at [neullabs.com](https://www.neullabs.com).
+
+---
+
+## Related projects
+
+grite stands on its own: nothing here requires any other project. It is maintained in the [tokenshore](https://github.com/tokenshore) organization alongside other tools for building software with AI agents.
+
 ## License
 
 MIT License — see [LICENSE](LICENSE) for details.
 
-Grite is built by [Neul Labs](https://neullabs.com).
+Grite is built by [Neul Labs](https://www.neullabs.com).

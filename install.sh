@@ -2,10 +2,10 @@
 set -euo pipefail
 
 # Install grite - git-backed issue tracking for coding agents and humans
-# Usage: curl -fsSL https://raw.githubusercontent.com/neul-labs/grite/main/install.sh | bash
+# Usage: curl -fsSL https://raw.githubusercontent.com/tokenshore/grite/main/install.sh | bash
 #    or: ./install.sh [OPTIONS]
 
-REPO="neul-labs/grite"
+REPO="tokenshore/grite"
 PREFIX="${HOME}/.local"
 FORCE_SOURCE=false
 
@@ -23,7 +23,7 @@ Options:
 
 Examples:
   # Quick install (downloads pre-built binary)
-  curl -fsSL https://raw.githubusercontent.com/neul-labs/grite/main/install.sh | bash
+  curl -fsSL https://raw.githubusercontent.com/tokenshore/grite/main/install.sh | bash
 
   # Install to custom location
   ./install.sh --prefix /usr/local

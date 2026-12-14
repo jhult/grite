@@ -5,7 +5,7 @@ $version = '0.3.0'
 $checksum = 'PLACEHOLDER_SHA256'
 $checksumType = 'sha256'
 
-$url64 = "https://github.com/neul-labs/grite/releases/download/v$version/grite-$version-x86_64-pc-windows-msvc.zip"
+$url64 = "https://github.com/tokenshore/grite/releases/download/v$version/grite-$version-x86_64-pc-windows-msvc.zip"
 
 $toolsDir = "$(Split-Path -parent $MyInvocation.MyCommand.Definition)"
 $installDir = Join-Path $toolsDir $packageName

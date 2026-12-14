@@ -4,7 +4,8 @@ This document defines the JSON output schemas returned by `grite` when `--json` 
 
 ## Response Envelope
 
-All JSON responses use a common envelope:
+All JSON responses use a common envelope. Output and exit codes are identical
+whether a command runs locally (`--no-daemon`) or through the daemon.
 
 ### Success
 
@@ -78,10 +79,15 @@ All IDs are lowercase hex without `0x`:
   "state": "open",
   "labels": ["bug", "p0"],
   "assignees": ["alice"],
+  "created_ts": 1700000000000,
   "updated_ts": 1700000000000,
-  "comment_count": 3
+  "comment_count": 3,
+  "rank": "V",
+  "score": 0.75
 }
 ```
+
+`rank` (backlog rank key) and `score` are `null` when unset.
 
 ### Event
 
@@ -340,11 +346,34 @@ Source values: `repo_default`, `env`, `flag`, `auto`
       "labels": [],
       "assignees": [],
       "updated_ts": 1700000000000,
-      "comment_count": 0
+      "comment_count": 0,
+      "rank": "V",
+      "score": null
     }
   ],
   "total": 12
 }
+```
+
+With `--sort rank`, issues are in backlog order: ranked issues by `(rank, issue_id)`, then unranked issues by creation time.
+
+### grite issue rank
+
+```json
+{
+  "moved": [ { "issue_id": "...", "rank": "V" } ],
+  "rebalanced": [ { "issue_id": "...", "rank": "k" } ],
+  "event_ids": ["..."],
+  "wal_head": "<git-commit-hash>"
+}
+```
+
+`moved` lists issues whose position changed, in backlog order (`rank` is `null` after `--clear`). `rebalanced` lists neighbours whose key was rewritten to make room without changing their order. A request that changes nothing returns empty lists and `"wal_head": null`.
+
+### grite issue score
+
+```json
+{ "issue_id": "...", "event_id": "...", "score": 0.75, "wal_head": "<git-commit-hash>" }
 ```
 
 ### grite issue show
@@ -379,10 +408,21 @@ Source values: `repo_default`, `env`, `flag`, `auto`
 {
   "pulled": true,
   "pushed": true,
-  "wal_head": "abc123...",
-  "remote_wal_head": "abc123..."
+  "pull_events": 2,
+  "pull_wal_head": "abc123...",
+  "push_success": true,
+  "push_rebased": true,
+  "push_events_rebased": 3,
+  "push_attempts": 1,
+  "events_applied": 2,
+  "backfilled": 0,
+  "wal_head": "def456...",
+  "message": "..."
 }
 ```
+
+`grite sync --pull` returns `{success, events, events_applied, events_rebased, wal_head, remote_wal_head, message}`;
+`grite sync --push` returns `{success, rebased, events_rebased, events_pulled, events_applied, backfilled, attempts, wal_head, message}`.
 
 ### grite doctor
 

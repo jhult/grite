@@ -369,18 +369,18 @@ jobs:
           SHA256="${{ steps.sha.outputs.sha256 }}"
 
           # Clone tap repo
-          git clone https://x-access-token:${{ secrets.HOMEBREW_TAP_TOKEN }}@github.com/neul-labs/homebrew-tap.git tap
+          git clone https://x-access-token:${{ (secrets.PACKAGE_REPOS_TOKEN || secrets.HOMEBREW_TAP_TOKEN) }}@github.com/neul-labs/homebrew-tap.git tap
 
           # Update formula
           cat > tap/Formula/grite.rb << EOF
           class Grite < Formula
             desc "Git-backed issue tracking for coding agents and humans"
-            homepage "https://github.com/neul-labs/grite"
+            homepage "https://github.com/tokenshore/grite"
             version "${VERSION}"
             license "MIT"
 
             on_macos do
-              url "https://github.com/neul-labs/grite/releases/download/v${VERSION}/grite-${VERSION}-universal-apple-darwin.tar.gz"
+              url "https://github.com/tokenshore/grite/releases/download/v${VERSION}/grite-${VERSION}-universal-apple-darwin.tar.gz"
               sha256 "${SHA256}"
             end
 

@@ -2,7 +2,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](../LICENSE)
 [![RubyGems](https://img.shields.io/gem/v/grite-cli)](https://rubygems.org/gems/grite-cli)
-[![Build Status](https://img.shields.io/github/actions/workflow/status/neul-labs/grite/ci.yml?branch=main)](https://github.com/neul-labs/grite/actions)
+[![Build Status](https://img.shields.io/github/actions/workflow/status/tokenshore/grite/ci.yml?branch=main)](https://github.com/tokenshore/grite/actions)
 
 **Git-backed issue tracking for coding agents and humans — distributed via RubyGems.**
 
@@ -74,7 +74,7 @@ No compilation is required. The binaries are pure native code with zero runtime 
 
 For full documentation, including architecture, API reference, and advanced usage, see the main project:
 
-- [github.com/neul-labs/grite](https://github.com/neul-labs/grite)
+- [github.com/tokenshore/grite](https://github.com/tokenshore/grite)
 - [docs.neullabs.com/grite](https://docs.neullabs.com/grite)
 
 ## License

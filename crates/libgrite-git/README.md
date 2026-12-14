@@ -3,7 +3,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](../LICENSE)
 [![Crates.io](https://img.shields.io/crates/v/libgrite-git.svg)](https://crates.io/crates/libgrite-git)
 [![Documentation](https://img.shields.io/badge/docs-docs.rs-green.svg)](https://docs.rs/libgrite-git)
-[![Build Status](https://img.shields.io/github/actions/workflow/status/neul-labs/grite/ci.yml?branch=main)](https://github.com/neul-labs/grite/actions)
+[![Build Status](https://img.shields.io/github/actions/workflow/status/tokenshore/grite/ci.yml?branch=main)](https://github.com/tokenshore/grite/actions)
 
 **Git-backed write-ahead log, distributed synchronization, and snapshot management for event-sourced applications.**
 
@@ -254,7 +254,7 @@ The `events/YYYY/MM/DD/<hash>.bin` structure prevents any single git tree from g
 
 ## See Also
 
-- [Grite Repository](https://github.com/neul-labs/grite) — Main project and documentation
+- [Grite Repository](https://github.com/tokenshore/grite) — Main project and documentation
 - [libgrite-core](../libgrite-core) — Data model and CRDT projections (used by this crate)
 - [libgrite-ipc](../libgrite-ipc) — IPC protocol for daemon communication
 - [docs.rs/libgrite-git](https://docs.rs/libgrite-git) — Full Rust API documentation

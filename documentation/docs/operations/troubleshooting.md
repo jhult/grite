@@ -395,7 +395,7 @@ If you have a JSON export:
 
 If these steps don't resolve your issue:
 
-1. Check the [GitHub Issues](https://github.com/neul-labs/grite/issues)
+1. Check the [GitHub Issues](https://github.com/tokenshore/grite/issues)
 2. Enable debug logging and capture output
 3. Report the issue with:
    - grite version (`grite --version`)

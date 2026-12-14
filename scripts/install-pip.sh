@@ -2,9 +2,9 @@
 set -euo pipefail
 
 # Install grite via pip
-# Usage: curl -fsSL https://raw.githubusercontent.com/neul-labs/grite/main/scripts/install-pip.sh | bash
+# Usage: curl -fsSL https://raw.githubusercontent.com/tokenshore/grite/main/scripts/install-pip.sh | bash
 
-REPO="neul-labs/grite"
+REPO="tokenshore/grite"
 
 error() { echo "ERROR: $*" >&2; exit 1; }
 info()  { echo "INFO:  $*"; }

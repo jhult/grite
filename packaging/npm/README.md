@@ -2,11 +2,13 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](../LICENSE)
 [![npm](https://img.shields.io/npm/v/grite-cli)](https://www.npmjs.com/package/grite-cli)
-[![Build Status](https://img.shields.io/github/actions/workflow/status/neul-labs/grite/ci.yml?branch=main)](https://github.com/neul-labs/grite/actions)
+[![Build Status](https://img.shields.io/github/actions/workflow/status/tokenshore/grite/ci.yml?branch=main)](https://github.com/tokenshore/grite/actions)
 
 **Git-backed issue tracking for coding agents and humans — distributed via npm.**
 
 This package provides the `grite` and `grite-daemon` binaries as an npm-installable package. It is a thin wrapper around the native Rust binaries, automatically downloading the correct platform-specific binary during installation.
+
+**[Website](https://grite.neullabs.com)** · **[Documentation](https://docs.neullabs.com/grite)** · **[GitHub](https://github.com/tokenshore/grite)**
 
 ---
 
@@ -74,8 +76,22 @@ No compilation is required. The binaries are pure native code with zero runtime 
 
 For full documentation, including architecture, API reference, and advanced usage, see the main project:
 
-- [github.com/neul-labs/grite](https://github.com/neul-labs/grite)
+- [github.com/tokenshore/grite](https://github.com/tokenshore/grite)
 - [docs.neullabs.com/grite](https://docs.neullabs.com/grite)
+
+## Part of the Neul Labs toolchain
+
+Explore the rest of the Neul Labs developer tools:
+
+| Project | Description |
+| --- | --- |
+| [rjest](https://github.com/neul-labs/rjest) | A blazing-fast, Jest-compatible test runner — 100x faster warm runs. |
+| [rpytest](https://github.com/neul-labs/rpytest) | Run your pytest suite faster. Change nothing. |
+| [rninja](https://github.com/neul-labs/rninja) | Drop-in Ninja replacement with built-in caching. |
+| [gity](https://github.com/neul-labs/gity) | Make large Git repositories feel instant. |
+| [stkd](https://github.com/neul-labs/stkd) | Stacked diffs for GitHub and GitLab. |
+
+Learn more at [neullabs.com](https://www.neullabs.com).
 
 ## License
 

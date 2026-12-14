@@ -3,7 +3,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](../LICENSE)
 [![Crates.io](https://img.shields.io/crates/v/libgrite-core.svg)](https://crates.io/crates/libgrite-core)
 [![Documentation](https://img.shields.io/badge/docs-docs.rs-green.svg)](https://docs.rs/libgrite-core)
-[![Build Status](https://img.shields.io/github/actions/workflow/status/neul-labs/grite/ci.yml?branch=main)](https://github.com/neul-labs/grite/actions)
+[![Build Status](https://img.shields.io/github/actions/workflow/status/tokenshore/grite/ci.yml?branch=main)](https://github.com/tokenshore/grite/actions)
 
 **The event-sourced CRDT engine at the heart of Grite — deterministic conflict resolution, content-addressed events, and high-performance embedded storage.**
 
@@ -211,7 +211,7 @@ While `libgrite-core` was built for issue tracking, its primitives are general-p
 
 ## See Also
 
-- [Grite Repository](https://github.com/neul-labs/grite) — Main project and documentation
+- [Grite Repository](https://github.com/tokenshore/grite) — Main project and documentation
 - [libgrite-git](../libgrite-git) — Git-backed WAL and sync (uses this crate's data model)
 - [libgrite-cli](../libgrite-cli) — Programmatic API (builds on this crate's storage)
 - [docs.rs/libgrite-core](https://docs.rs/libgrite-core) — Full Rust API documentation

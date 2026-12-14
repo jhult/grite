@@ -1,8 +1,8 @@
 site_name: Grite Documentation
 site_description: A repo-local, git-backed issue/task system for AI coding agents and humans
 site_url: https://docs.neullabs.com/grite/
-repo_url: https://github.com/neul-labs/grite
-repo_name: neul-labs/grite
+repo_url: https://github.com/tokenshore/grite
+repo_name: tokenshore/grite
 edit_uri: edit/main/documentation/docs/
 
 theme:
@@ -28,8 +28,6 @@ theme:
   features:
     - navigation.instant
     - navigation.tracking
-    - navigation.tabs
-    - navigation.tabs.sticky
     - navigation.sections
     - navigation.expand
     - navigation.indexes
@@ -86,7 +84,7 @@ markdown_extensions:
 extra:
   social:
     - icon: fontawesome/brands/github
-      link: https://github.com/neul-labs/grite
+      link: https://github.com/tokenshore/grite
   generator: false
 
 extra_css:

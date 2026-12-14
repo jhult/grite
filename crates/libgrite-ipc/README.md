@@ -3,7 +3,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](../LICENSE)
 [![Crates.io](https://img.shields.io/crates/v/libgrite-ipc.svg)](https://crates.io/crates/libgrite-ipc)
 [![Documentation](https://img.shields.io/badge/docs-docs.rs-green.svg)](https://docs.rs/libgrite-ipc)
-[![Build Status](https://img.shields.io/github/actions/workflow/status/neul-labs/grite/ci.yml?branch=main)](https://github.com/neul-labs/grite/actions)
+[![Build Status](https://img.shields.io/github/actions/workflow/status/tokenshore/grite/ci.yml?branch=main)](https://github.com/tokenshore/grite/actions)
 
 **Zero-copy inter-process communication over Unix domain sockets for high-performance local RPC.**
 
@@ -208,7 +208,7 @@ The only downside is that Unix domain sockets are not portable to Windows. Grite
 
 ## See Also
 
-- [Grite Repository](https://github.com/neul-labs/grite) — Main project and documentation
+- [Grite Repository](https://github.com/tokenshore/grite) — Main project and documentation
 - [grite-daemon](../grite-daemon) — The background daemon that uses this protocol
 - [grite](../grite) — The CLI frontend that speaks this protocol
 - [docs.rs/libgrite-ipc](https://docs.rs/libgrite-ipc) — Full Rust API documentation

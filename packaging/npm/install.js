@@ -6,7 +6,7 @@ const path = require('path');
 const { execSync } = require('child_process');
 const os = require('os');
 
-const REPO = 'neul-labs/grite';
+const REPO = 'tokenshore/grite';
 const pkg = require('./package.json');
 const VERSION = pkg.version;
 
@@ -136,7 +136,7 @@ async function install() {
     console.log('Successfully installed grite');
   } catch (error) {
     console.error('Installation failed:', error.message);
-    console.error('You can install manually from: https://github.com/neul-labs/grite/releases');
+    console.error('You can install manually from: https://github.com/tokenshore/grite/releases');
     process.exit(1);
   }
 }

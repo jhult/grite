@@ -20,7 +20,7 @@ Grite keeps an append-only event log in git refs, builds a fast local materializ
 ## Quick Install
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/neul-labs/grite/main/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/tokenshore/grite/main/install.sh | bash
 ```
 
 See [Installation](getting-started/installation.md) for other methods including Homebrew, Cargo, npm, pip, and gem.

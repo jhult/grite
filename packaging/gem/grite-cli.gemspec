@@ -6,14 +6,14 @@ Gem::Specification.new do |spec|
 
   spec.summary       = 'Git-backed issue tracking for coding agents and humans'
   spec.description   = 'Grite is a repo-local, git-backed issue/task system designed for coding agents and humans. It maintains an append-only event log in git refs, builds a fast local materialized view, and never writes tracked state into the working tree.'
-  spec.homepage      = 'https://github.com/neul-labs/grite'
+  spec.homepage      = 'https://github.com/tokenshore/grite'
   spec.license       = 'MIT'
 
   spec.required_ruby_version = '>= 2.7.0'
 
   spec.metadata['homepage_uri'] = spec.homepage
-  spec.metadata['source_code_uri'] = 'https://github.com/neul-labs/grite'
-  spec.metadata['changelog_uri'] = 'https://github.com/neul-labs/grite/releases'
+  spec.metadata['source_code_uri'] = 'https://github.com/tokenshore/grite'
+  spec.metadata['changelog_uri'] = 'https://github.com/tokenshore/grite/releases'
 
   spec.files = Dir.chdir(__dir__) do
     `git ls-files -z`.split("\x0").reject do |f|

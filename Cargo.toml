@@ -15,8 +15,8 @@ version = "0.5.3"
 edition = "2021"
 license = "MIT"
 rust-version = "1.75"
-repository = "https://github.com/neul-labs/grite"
-homepage = "https://github.com/neul-labs/grite"
+repository = "https://github.com/tokenshore/grite"
+homepage = "https://github.com/tokenshore/grite"
 documentation = "https://docs.neullabs.com/grite"
 readme = "README.md"
 keywords = ["git", "issue-tracker", "crdt", "agents", "distributed"]
@@ -29,7 +29,7 @@ ciborium = "0.2"
 sled = "0.34"
 git2 = { version = "0.20", features = ["vendored-libgit2", "vendored-openssl"] }
 serde = { version = "1.0", features = ["derive"] }
-serde_json = "1.0"
+serde_json = { version = "1.0", features = ["float_roundtrip"] }
 toml = "0.8"
 clap = { version = "4.4", features = ["derive"] }
 thiserror = "1.0"

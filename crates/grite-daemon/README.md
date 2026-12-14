@@ -3,7 +3,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](../LICENSE)
 [![Crates.io](https://img.shields.io/crates/v/grite-daemon.svg)](https://crates.io/crates/grite-daemon)
 [![Documentation](https://img.shields.io/badge/docs-docs.rs-green.svg)](https://docs.rs/grite-daemon)
-[![Build Status](https://img.shields.io/github/actions/workflow/status/neul-labs/grite/ci.yml?branch=main)](https://github.com/neul-labs/grite/actions)
+[![Build Status](https://img.shields.io/github/actions/workflow/status/tokenshore/grite/ci.yml?branch=main)](https://github.com/tokenshore/grite/actions)
 
 **High-performance background daemon for Grite — eliminates per-command startup overhead and enables concurrent, multi-process access to the issue database.**
 
@@ -211,7 +211,7 @@ If the daemon socket is unavailable or corrupted, the CLI transparently falls ba
 
 ## See Also
 
-- [Grite Repository](https://github.com/neul-labs/grite) — Main project and documentation
+- [Grite Repository](https://github.com/tokenshore/grite) — Main project and documentation
 - [grite](../grite) — The CLI frontend that uses this daemon
 - [libgrite-ipc](../libgrite-ipc) — IPC protocol and client library
 - [docs.rs/grite-daemon](https://docs.rs/grite-daemon) — Rust API documentation

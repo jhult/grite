@@ -3,7 +3,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](../LICENSE)
 [![Crates.io](https://img.shields.io/crates/v/libgrite-cli.svg)](https://crates.io/crates/libgrite-cli)
 [![Documentation](https://img.shields.io/badge/docs-docs.rs-green.svg)](https://docs.rs/libgrite-cli)
-[![Build Status](https://img.shields.io/github/actions/workflow/status/neul-labs/grite/ci.yml?branch=main)](https://github.com/neul-labs/grite/actions)
+[![Build Status](https://img.shields.io/github/actions/workflow/status/tokenshore/grite/ci.yml?branch=main)](https://github.com/tokenshore/grite/actions)
 
 **Programmatic API for all Grite operations — embed issue tracking, task coordination, and distributed sync directly into your Rust applications.**
 
@@ -288,7 +288,7 @@ Library behavior is controlled through `ResolveOptions` and environment variable
 
 ## See Also
 
-- [Grite Repository](https://github.com/neul-labs/grite) — Main project and documentation
+- [Grite Repository](https://github.com/tokenshore/grite) — Main project and documentation
 - [grite](../grite) — The CLI binary that wraps this library
 - [libgrite-core](../libgrite-core) — Data model and storage engine
 - [libgrite-git](../libgrite-git) — Git-backed WAL and sync
