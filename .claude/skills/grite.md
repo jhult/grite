@@ -9,7 +9,6 @@ domain: project-management
 role: specialist
 scope: operations
 output-format: commands
-model: haiku
 triggers:
   - grite
   - issue tracker
@@ -18,7 +17,6 @@ triggers:
   - dependencies
   - ready work
 metadata:
-  author: jhult
   version: 1.0.0
 ---
 
